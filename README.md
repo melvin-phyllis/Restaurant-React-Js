@@ -81,27 +81,27 @@ Endpoints utilisés dans le code:
 
 
 **Captures d’écran**
-- Déposez vos images PNG/JPG dans `public/screenshots/` avec ces noms:
-  - `landing.png` — Page d’accueil
-  - `menu.png` — Page Menu
-  - `backoffice.png` — Backoffice (formulaire + liste)
+
 
 
 
 
 <picture>
+**Page d’accueil**
   <source srcset="public/screenshots/iPhone-13-PRO-landing.png" type="image/webp">
   <img src="public/screenshots/iPhone-13-PRO-landing.png" alt="Landing" />
   
 </picture>
 
 <picture>
+**Page Menu**
   <source srcset="public/screenshots/iPhone-13-PRO-menu.png" type="image/webp">
   <img src="public/screenshots/iPhone-13-PRO-menu.png" alt="Menu" />
   
 </picture>
 
 <picture>
+**Backoffice (formulaire + liste)**
   <source srcset="public/screenshots/iPhone-13-PRO-backoffice.png" type="image/webp">
   <img src="public/screenshots/iPhone-13-PRO-backoffice.png" alt="Backoffice" />
   
